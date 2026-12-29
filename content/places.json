@@ -1,0 +1,19 @@
+{
+  "bounds": { "west": 5, "east": 92, "south": 3, "north": 56 },
+  "places": [
+    { "id": "bratislava", "name": "Bratislava", "country": "Slovakia", "lat": 48.15, "lon": 17.11, "label": "right",
+      "note": "Jim taught at Comenius University as a Fulbright professor." },
+    { "id": "haifa", "name": "Haifa & Acre", "country": "Israel", "lat": 32.87, "lon": 35.04, "label": "left",
+      "note": "The last stop of the 2023 journey, with visits to historic sites of several faiths and to the old port city of Acre." },
+    { "id": "dubai", "name": "Dubai & Abu Dhabi", "country": "United Arab Emirates", "lat": 24.9, "lon": 54.9, "label": "left",
+      "note": "Visited in 2023 on the way from India to Oman, including the Sheikh Zayed Grand Mosque in Abu Dhabi." },
+    { "id": "muscat", "name": "Muscat", "country": "Oman", "lat": 23.6, "lon": 58.4, "label": "below",
+      "note": "A reunion in 2023 with former students and friends from many years past." },
+    { "id": "pune", "name": "Pune", "country": "Maharashtra, India", "lat": 18.52, "lon": 73.86, "label": "left",
+      "note": "Jim earned his Master of Commerce at the University of Pune. He returned to the city in 2023 to present research at Symbiosis University." },
+    { "id": "kerala", "name": "Kerala", "country": "India", "lat": 10.0, "lon": 76.4, "label": "left",
+      "note": "Cultural and historic sites in India’s southwest, visited during the 2023 sabbatical." },
+    { "id": "chennai", "name": "Chennai", "country": "Tamil Nadu, India", "lat": 13.08, "lon": 80.27, "label": "right",
+      "note": "In 2023 Jim taught several classes at the American School of Chennai." }
+  ]
+}
