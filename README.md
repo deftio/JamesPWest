@@ -36,5 +36,5 @@ The site works without JavaScript. The Journeys map uses [bitwrench](https://git
 
 - Confirm permissions and family details. The list is in `SOURCES.md`.
 - Set `"preview": false` in `content/site.json` and rebuild. Until then, every page asks search engines not to index it.
-- Publish only the `site/` folder. It works unchanged on Cloudflare Pages, GitHub Pages or any web server.
+- Publish only the `site/` folder. It works unchanged on Cloudflare Pages (set the output directory to `site`) or any web server. GitHub Pages can only publish a branch's root or `docs/` folder, so it would need a small Actions workflow to publish `site/`.
 - Keep this repository private.

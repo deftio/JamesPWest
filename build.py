@@ -31,6 +31,7 @@ META = {
                  "India, Slovakia, the Gulf and beyond: the travels that shaped the life and work of James Patrick West."),
     "about": ("about", "About Jim | James P. West",
               "James Patrick West is professor emeritus of economics and business at Moravian University, and a poet."),
+    "404": ("404", "Page not found | James P. West", "This page could not be found."),
 }
 
 
@@ -220,6 +221,7 @@ def layout(page, body, nav, scripts=""):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{CONFIG["url"]}/assets/images/main-photo.jpg">
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/css/style.css">{data}
 </head>
 <body>
@@ -276,6 +278,13 @@ def main():
                        '\n<script src="assets/js/journeys.js"></script>')
         (SITE / f"{page}.html").write_text(layout(page, body, nav, scripts), encoding="utf-8")
         print(f"site/{page}.html")
+
+    # The host shows this page at any mistyped address, so its links start from the top of the site.
+    page = layout("404", (PAGES / "404.html").read_text(encoding="utf-8"), nav)
+    page = page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="/">', 1)
+    page = re.sub(r'<a class="skip".*?</a>\n|<link rel="canonical".*?>\n|<meta property="og:.*?>\n', "", page)
+    (SITE / "404.html").write_text(page, encoding="utf-8")
+    print("site/404.html")
 
 
 if __name__ == "__main__":

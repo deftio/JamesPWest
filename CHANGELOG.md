@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added hosting files: `.nojekyll`, `robots.txt`, a 404 page and a home-screen icon (written by Claude).
+
 ## 0.1.0 (December 28, 2026)
 
 - First private draft: Home, Poetry, Reflections, Published Works, Journeys and About.
